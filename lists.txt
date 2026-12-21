@@ -120,3 +120,4 @@ https://blocklistproject.github.io/Lists/alt-version/ransomware-nl.txt
 https://blocklistproject.github.io/Lists/alt-version/redirect-nl.txt
 https://blocklistproject.github.io/Lists/alt-version/scam-nl.txt
 https://blocklistproject.github.io/Lists/alt-version/tracking-nl.txt
+https://netapi.com/api2/netapi-compromised-domains-short.txt
